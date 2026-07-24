@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <!-- The calculator display -->
+    <input id="d" type="text" readonly style="width:160px; font-size:20px; display:block; margin-bottom:5px;"><br>
+
+    <!-- The button rows -->
+    <button onclick="d.value=''">C</button>
+    <button onclick="d.value+='/'">/</button>
+    <button onclick="d.value+='*'">*</button>
+    <button onclick="d.value+='-'">-</button><br>
+
+    <button onclick="d.value+='7'">7</button>
+    <button onclick="d.value+='8'">8</button>
+    <button onclick="d.value+='9'">9</button>
+    <button onclick="d.value+='+'">+</button><br>
+
+    <button onclick="d.value+='4'">4</button>
+    <button onclick="d.value+='5'">5</button>
+    <button onclick="d.value+='6'">6</button>
+    <button onclick="try{d.value=eval(d.value)}catch{d.value='Error'}">=</button><br>
+
+    <button onclick="d.value+='1'">1</button>
+    <button onclick="d.value+='2'">2</button>
+    <button onclick="d.value+='3'">3</button>
+    <button onclick="d.value+='0'">0</button>
+
+    <script>
+
+        const d = document.getElementById('d');
+    </script>
+</body>
+</html>
